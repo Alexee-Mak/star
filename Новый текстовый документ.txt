@@ -1,0 +1,20 @@
+mysqld --initialize-insecure --datadir=C:\Users\%USERNAME%\mysql_new_data
+
+mysql --user=root --password=root --port=3306 --default-character-set=utf8mb4
+mysql --user=root --password=root --port=3306
+SET NAMES utf8mb4;
+SOURCE C:/init.sql;
+
+SOURCE D:\ini.sql;
+
+SHOW DATABASES;
+USE lab6_db;
+SHOW TABLES;
+
+
+
+
+
+      %CATALINA_HOME%\bin\startup.bat      // в том же cmd
+    or
+      %CATALINA_HOME%\bin\catalina.bat start  //  отдеьлны
